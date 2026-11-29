@@ -1,6 +1,90 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+    <!-- Primary SEO & Canonical -->
+    <title>Coco Studio | Indie Game Studio (PC &amp; Android Games)</title>
+    <meta name="description" content="Coco Studio is an indie game studio in India building creative, family-friendly PC and Android games with zero generative AI, including Bone Dash and Basics." />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://cocogamestudio.com/" />
+
+    <!-- Open Graph / Social Sharing -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://cocogamestudio.com/" />
+    <meta property="og:site_name" content="Coco Studio" />
+    <meta property="og:title" content="Coco Studio | Indie Game Studio (PC &amp; Android Games)" />
+    <meta property="og:description" content="We develop creative, family-friendly games for PC and Android with a strict No Generative AI approach. Play Bone Dash and Basics on Google Play." />
+    <!-- Optional: add og:image pointing to your studio logo or banner URL -->
+    <!-- <meta property="og:image" content="https://cocogamestudio.com/assets/og-image.png" /> -->
+    <!-- Twitter / X Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:site" content="@CocoGameStudio" />
+    <meta name="twitter:title" content="Coco Studio | Indie Game Studio (PC &amp; Android Games)" />
+    <meta name="twitter:description" content="Indie game studio in India developing creative PC and Android games with zero generative AI. Check out Bone Dash and Basics." />
+
+    <!-- Structured Data (JSON-LD) -->
+    <script type="application/ld+json">
+        {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "Organization",
+              "@id": "https://cocogamestudio.com/#organization",
+              "name": "Coco Studio",
+              "url": "https://cocogamestudio.com/",
+              "email": "coco.games.studio@gmail.com",
+              "description": "Indie game studio in India developing creative, family-friendly games for PC and Android with a strict No Generative AI policy.",
+              "address": {
+                "@type": "PostalAddress",
+                "addressCountry": "IN"
+              },
+              "sameAs": [
+                "https://www.instagram.com/coco.game.studio/",
+                "https://x.com/CocoGameStudio",
+                "https://www.linkedin.com/company/coco-game-studio/",
+                "https://www.youtube.com/@CocoGameDev",
+                "https://play.google.com/store/apps/dev?id=7683531675243408309",
+                "https://cocogamestudio.itch.io/",
+                "https://discord.gg/hgUjb6v26"
+              ]
+            },
+            {
+              "@type": "WebSite",
+              "@id": "https://cocogamestudio.com/#website",
+              "url": "https://cocogamestudio.com/",
+              "name": "Coco Studio",
+              "publisher": {
+                "@id": "https://cocogamestudio.com/#organization"
+              }
+            },
+            {
+              "@type": "VideoGame",
+              "name": "Bone Dash",
+              "description": "A Swipe & Shoot casual mobile game.",
+              "genre": "Casual",
+              "gamePlatform": "Android",
+              "operatingSystem": "Android",
+              "applicationCategory": "Game",
+              "author": {
+                "@id": "https://cocogamestudio.com/#organization"
+              },
+              "url": "https://play.google.com/store/apps/details?id=com.CocoStudio.BashDash"
+            },
+            {
+              "@type": "VideoGame",
+              "name": "Basics",
+              "description": "A level-based game with multiple mechanics.",
+              "genre": "Casual",
+              "gamePlatform": "Android",
+              "operatingSystem": "Android",
+              "applicationCategory": "Game",
+              "author": {
+                "@id": "https://cocogamestudio.com/#organization"
+              },
+              "url": "https://play.google.com/store/apps/details?id=com.CocoStudio.Basics"
+            }
+          ]
+        }
+    </script>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Coco Studio - Indie Game Studio</title>
@@ -463,6 +547,7 @@
                 height: 100%;
                 object-fit: contain;
             }
+
         .lightbox {
             display: none;
             position: fixed;
@@ -485,6 +570,7 @@
                 object-fit: contain;
                 border-radius: 8px;
             }
+
         .info-content h3 {
             color: var(--primary-color);
             margin: 1rem 0 0.5rem 0;
@@ -676,77 +762,272 @@
         }
 
         /* ===== Design refresh: handmade indie look ===== */
-        html { scroll-padding-top: 72px; }
-        html[data-theme="light"] {
-            --bg-primary: #fff4db; --bg-secondary: #ffe9bd; --bg-tertiary: #fff4db;
-            --text-primary: #2b1d10; --text-secondary: #5e4630;
-            --border-color: #e3c98f; --line: #2b1d10; --card-bg: #fffaf0;
-            --accent: #faba47; --accent-text: #8a5a1c; --shadow-solid: #2b1d10;
+        html {
+            scroll-padding-top: 72px;
         }
-        html[data-theme="dark"] {
-            --bg-primary: #1c140d; --bg-secondary: #261b11; --bg-tertiary: #1c140d;
-            --text-primary: #fff4db; --text-secondary: #d9c6a3;
-            --border-color: #3a2b1c; --line: #6b5238; --card-bg: #2e2216;
-            --accent: #faba47; --accent-text: #faba47; --shadow-solid: #faba47;
-        }
-        :focus-visible { outline: 3px solid var(--accent-text); outline-offset: 3px; }
-        body { font-family: 'Nunito', 'Segoe UI', sans-serif; font-size: 1.05rem; padding-top: 72px; }
-        h1, h2, h3, .logo { font-family: 'Fredoka', 'Segoe UI', sans-serif; }
 
-        header { height: 72px; padding: 0 2rem; display: flex; align-items: center; border-bottom: 2px solid var(--line); }
-        header nav { width: 100%; }
-        .logo { display: flex; align-items: center; gap: 0.6rem; font-size: 1.5rem; color: var(--accent-text); }
-        .logo-image { height: 36px; width: auto; }
-        nav a { font-weight: 700; }
-        nav a:hover { color: var(--accent-text); text-decoration: underline wavy; text-underline-offset: 6px; }
-        .hero { margin-top: 0; padding: 6rem 2rem 7rem; background: radial-gradient(color-mix(in srgb, var(--line) 28%, transparent) 1.5px, transparent 2px) 0 0 / 24px 24px, var(--bg-primary); }
-        .hero h1 { font-size: clamp(2.4rem, 6vw, 4rem); line-height: 1.1; max-width: 16ch; margin: 0 auto 1.5rem; }
-        .pledge { display: inline-block; padding: 0.4rem 1.2rem; margin-bottom: 1.5rem; border: 2px dashed var(--accent-text); border-radius: 50px; color: var(--accent-text); background: var(--bg-primary); font-weight: 800; letter-spacing: 0.05em; }
+            html[data-theme="light"] {
+                --bg-primary: #fff4db;
+                --bg-secondary: #ffe9bd;
+                --bg-tertiary: #fff4db;
+                --text-primary: #2b1d10;
+                --text-secondary: #5e4630;
+                --border-color: #e3c98f;
+                --line: #2b1d10;
+                --card-bg: #fffaf0;
+                --accent: #faba47;
+                --accent-text: #8a5a1c;
+                --shadow-solid: #2b1d10;
+            }
+
+            html[data-theme="dark"] {
+                --bg-primary: #1c140d;
+                --bg-secondary: #261b11;
+                --bg-tertiary: #1c140d;
+                --text-primary: #fff4db;
+                --text-secondary: #d9c6a3;
+                --border-color: #3a2b1c;
+                --line: #6b5238;
+                --card-bg: #2e2216;
+                --accent: #faba47;
+                --accent-text: #faba47;
+                --shadow-solid: #faba47;
+            }
+
+        :focus-visible {
+            outline: 3px solid var(--accent-text);
+            outline-offset: 3px;
+        }
+
+        body {
+            font-family: 'Nunito', 'Segoe UI', sans-serif;
+            font-size: 1.05rem;
+            padding-top: 72px;
+        }
+
+        h1, h2, h3, .logo {
+            font-family: 'Fredoka', 'Segoe UI', sans-serif;
+        }
+
+        header {
+            height: 72px;
+            padding: 0 2rem;
+            display: flex;
+            align-items: center;
+            border-bottom: 2px solid var(--line);
+        }
+
+            header nav {
+                width: 100%;
+            }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 0.6rem;
+            font-size: 1.5rem;
+            color: var(--accent-text);
+        }
+
+        .logo-image {
+            height: 36px;
+            width: auto;
+        }
+
+        nav a {
+            font-weight: 700;
+        }
+
+            nav a:hover {
+                color: var(--accent-text);
+                text-decoration: underline wavy;
+                text-underline-offset: 6px;
+            }
+
+        .hero {
+            margin-top: 0;
+            padding: 6rem 2rem 7rem;
+            background: radial-gradient(color-mix(in srgb, var(--line) 28%, transparent) 1.5px, transparent 2px) 0 0 / 24px 24px, var(--bg-primary);
+        }
+
+            .hero h1 {
+                font-size: clamp(2.4rem, 6vw, 4rem);
+                line-height: 1.1;
+                max-width: 16ch;
+                margin: 0 auto 1.5rem;
+            }
+
+        .pledge {
+            display: inline-block;
+            padding: 0.4rem 1.2rem;
+            margin-bottom: 1.5rem;
+            border: 2px dashed var(--accent-text);
+            border-radius: 50px;
+            color: var(--accent-text);
+            background: var(--bg-primary);
+            font-weight: 800;
+            letter-spacing: 0.05em;
+        }
 
         .cta-button, .submit-btn, .newsletter-btn, .game-links a {
-            background: var(--accent); color: #2b1d10; border: 2px solid var(--line);
-            box-shadow: 3px 3px 0 var(--shadow-solid); font-family: 'Fredoka', sans-serif; font-weight: 700;
+            background: var(--accent);
+            color: #2b1d10;
+            border: 2px solid var(--line);
+            box-shadow: 3px 3px 0 var(--shadow-solid);
+            font-family: 'Fredoka', sans-serif;
+            font-weight: 700;
         }
-        .cta-button:hover, .submit-btn:hover, .newsletter-btn:hover, .game-links a:hover {
-            transform: translate(-2px, -2px); box-shadow: 5px 5px 0 var(--shadow-solid); opacity: 1;
+
+            .cta-button:hover, .submit-btn:hover, .newsletter-btn:hover, .game-links a:hover {
+                transform: translate(-2px, -2px);
+                box-shadow: 5px 5px 0 var(--shadow-solid);
+                opacity: 1;
+            }
+
+        .about h2, .games h2, .contact h2, .modal-header h2, .info-content h3, .newsletter-section h3 {
+            color: var(--accent-text);
         }
-        .about h2, .games h2, .contact h2, .modal-header h2, .info-content h3, .newsletter-section h3 { color: var(--accent-text); }
-        .about p { max-width: 60ch; }
 
-        .pledge-section { padding: 5rem 2rem; background: var(--accent); color: #2b1d10; border-block: 2px solid var(--line); }
-        .pledge-inner { max-width: 900px; margin: 0 auto; display: flex; align-items: center; gap: 3rem; }
-        .seal { width: 190px; flex: none; transform: rotate(-8deg); }
-        .pledge-section h2 { font-size: clamp(1.8rem, 4vw, 2.6rem); line-height: 1.15; margin-bottom: 1rem; }
-        .pledge-section p { font-size: 1.15rem; max-width: 52ch; }
+        .about p {
+            max-width: 60ch;
+        }
 
-        .games-grid { gap: 2.5rem; padding: 0.5rem; }
-        .game-card { display: flex; flex-direction: column; background: var(--card-bg); border: 2px solid var(--line); border-radius: 14px 18px 14px 20px; box-shadow: 6px 6px 0 var(--shadow-solid); transform: rotate(var(--tilt, 0deg)); transition: transform 0.2s, box-shadow 0.2s; }
-        .game-card:nth-child(odd) { --tilt: -1deg; }
-        .game-card:nth-child(even) { --tilt: 1deg; }
-        .game-card:hover, .game-card:focus-visible { transform: rotate(0deg) translate(-2px, -2px); box-shadow: 9px 9px 0 var(--shadow-solid); }
-        .game-image-1, .game-image-2 { aspect-ratio: 16 / 10; border-bottom: 2px solid var(--line); background: radial-gradient(#2b1d10 1.5px, transparent 2px) 0 0 / 18px 18px, var(--accent); }
+        .pledge-section {
+            padding: 5rem 2rem;
+            background: var(--accent);
+            color: #2b1d10;
+            border-block: 2px solid var(--line);
+        }
+
+        .pledge-inner {
+            max-width: 900px;
+            margin: 0 auto;
+            display: flex;
+            align-items: center;
+            gap: 3rem;
+        }
+
+        .seal {
+            width: 190px;
+            flex: none;
+            transform: rotate(-8deg);
+        }
+
+        .pledge-section h2 {
+            font-size: clamp(1.8rem, 4vw, 2.6rem);
+            line-height: 1.15;
+            margin-bottom: 1rem;
+        }
+
+        .pledge-section p {
+            font-size: 1.15rem;
+            max-width: 52ch;
+        }
+
+        .games-grid {
+            gap: 2.5rem;
+            padding: 0.5rem;
+        }
+
+        .game-card {
+            display: flex;
+            flex-direction: column;
+            background: var(--card-bg);
+            border: 2px solid var(--line);
+            border-radius: 14px 18px 14px 20px;
+            box-shadow: 6px 6px 0 var(--shadow-solid);
+            transform: rotate(var(--tilt, 0deg));
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+
+            .game-card:nth-child(odd) {
+                --tilt: -1deg;
+            }
+
+            .game-card:nth-child(even) {
+                --tilt: 1deg;
+            }
+
+            .game-card:hover, .game-card:focus-visible {
+                transform: rotate(0deg) translate(-2px, -2px);
+                box-shadow: 9px 9px 0 var(--shadow-solid);
+            }
+
+        .game-image-1, .game-image-2 {
+            aspect-ratio: 16 / 10;
+            border-bottom: 2px solid var(--line);
+            background: radial-gradient(#2b1d10 1.5px, transparent 2px) 0 0 / 18px 18px, var(--accent);
+        }
+
         .game-image-1 {
             background: url("Images/BoneDashThumbnail.jpg") center / cover no-repeat, var(--accent);
         }
+
         .game-image-2 {
             background: url("Images/BasicsThumbnail.png") center / cover no-repeat, var(--accent);
         }
-        .badge { background: transparent; border: 1.5px solid var(--line); color: var(--text-primary); font-weight: 700; }
 
-        .form-group input, .form-group textarea, .newsletter-form input { border: 2px solid var(--line); border-radius: 10px; }
-        .form-group input:focus, .form-group textarea:focus, .newsletter-form input:focus { border-color: var(--accent-text); box-shadow: 3px 3px 0 var(--accent); }
-        .newsletter-section { border: 2px dashed var(--line); }
-        .modal-content { border: 2px solid var(--line); box-shadow: 8px 8px 0 var(--shadow-solid); }
-        footer { border-top: 2px solid var(--line); }
+        .badge {
+            background: transparent;
+            border: 1.5px solid var(--line);
+            color: var(--text-primary);
+            font-weight: 700;
+        }
+
+        .form-group input, .form-group textarea, .newsletter-form input {
+            border: 2px solid var(--line);
+            border-radius: 10px;
+        }
+
+            .form-group input:focus, .form-group textarea:focus, .newsletter-form input:focus {
+                border-color: var(--accent-text);
+                box-shadow: 3px 3px 0 var(--accent);
+            }
+
+        .newsletter-section {
+            border: 2px dashed var(--line);
+        }
+
+        .modal-content {
+            border: 2px solid var(--line);
+            box-shadow: 8px 8px 0 var(--shadow-solid);
+        }
+
+        footer {
+            border-top: 2px solid var(--line);
+        }
 
         @media (max-width: 600px) {
-            header { padding: 0 1rem; }
-            .logo span { display: none; }
-            nav ul { gap: 0.8rem; font-size: 0.9rem; }
-            .pledge-inner { flex-direction: column; text-align: center; gap: 1.5rem; }
-            .seal { width: 150px; }
+            header {
+                padding: 0 1rem;
+            }
+
+            .logo span {
+                display: none;
+            }
+
+            nav ul {
+                gap: 0.8rem;
+                font-size: 0.9rem;
+            }
+
+            .pledge-inner {
+                flex-direction: column;
+                text-align: center;
+                gap: 1.5rem;
+            }
+
+            .seal {
+                width: 150px;
+            }
         }
-        @media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; } }
+
+        @media (prefers-reduced-motion: reduce) {
+            * {
+                transition: none !important;
+                animation: none !important;
+            }
+        }
     </style>
 </head>
 <body>
